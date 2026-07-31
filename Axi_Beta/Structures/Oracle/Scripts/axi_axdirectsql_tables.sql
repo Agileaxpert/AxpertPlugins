@@ -496,13 +496,13 @@ INSERT INTO axdirectsql
 )
 VALUES
 (
-    99999999990037,
+    99999999990023,
     'F',
     0,
     NULL,
-    'admin',
+    'rekhancia',
     TO_TIMESTAMP('2025-12-23 13:35:16', 'YYYY-MM-DD HH24:MI:SS'),
-    'admin',
+    'rekhancia',
     TO_TIMESTAMP('2025-12-22 16:01:14', 'YYYY-MM-DD HH24:MI:SS'),
     NULL,
     1,
@@ -551,12 +551,11 @@ VALUES
 )
 >>
 
-<<
+
 Insert into AXDIRECTSQL (AXDIRECTSQLID,CANCEL,SOURCEID,MAPNAME,USERNAME,MODIFIEDON,CREATEDBY,CREATEDON,WKID,APP_LEVEL,APP_DESC,APP_SLEVEL,CANCELREMARKS,WFROLES,SQLNAME,DDLDATATYPE,SQLSRC,SQLSRCCND,SQLTEXT,PARAMCAL,SQLPARAMS,ACCESSSTRING,GROUPNAME,SQLQUERYCOLS,CACHEDATA,CACHEINTERVAL,ENCRYPTEDFLDS,ADSDESC,SMARTLISTCND,PAGINATION,APPLYDIMENSIONS) values (99999999990023,'F',0,null,'rekhancia',to_date('20-05-26','DD-MM-RR'),'rekhancia',to_date('20-05-26','DD-MM-RR'),null,1,1,null,null,null,'axi_nongridfieldlist',null,'Metadata',1,'select caption||'' (''||fname||'')'' displaydata, caption, fname name, 
 tstruct,SUBSTR(modeofentry, 1, 1) AS moe, axpflds.datatype ,fldsql,dcname,asgrid,listvalues fromlist,srckey normalized
  from axpflds where tstruct = :param1 and asgrid = ''F'' and hidden = ''F'' and modeofentry in (''accept'',''select'') 
  and savevalue = ''T'' and axpflds.datatype <> ''i'' order by ordno ASC','param1','param1~Character~','ALL',null,null,'F','6 Hr',null,null,null,'T','F')
->>
 
 
 <<
