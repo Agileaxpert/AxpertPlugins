@@ -1,0 +1,19 @@
+{
+  "ManagerType": "Plugins",
+  "Products": [
+    {
+      "ProductName": "A-PlgCloudTest01",
+      "ProductDescription": "",
+      "ProductVersion": "1",
+      "ProductAuthor": "admin",
+      "ProductCreatedOn": "2026-12-03T07:19:30Z",
+      "Icon": "shopping_cart",
+      "ColorClass": "orange",
+      "Tags": [
+        "A",
+        "PlgCloudTest01"
+      ],
+      "Category": "Enterprise"
+    }
+  ]
+}
