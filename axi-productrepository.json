@@ -14,6 +14,19 @@
         "PrdPushTest1"
       ],
       "Category": "Enterprise"
+    },
+    {
+      "ProductName": "PrdTestLocal",
+      "ProductDescription": "Local test",
+      "ProductVersion": "1",
+      "ProductAuthor": "admin",
+      "ProductCreatedOn": "2026-12-03T05:23:12Z",
+      "Icon": "shopping_cart",
+      "ColorClass": "orange",
+      "Tags": [
+        "PrdTestLocal"
+      ],
+      "Category": "Enterprise"
     }
   ]
 }
